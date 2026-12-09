@@ -1,0 +1,59 @@
+# Scoring configuration (方案 §7).
+# Five dimensions, base weights sum to 1.0. Each signal declares its
+# normalization method, direction, and rolling window. Tunable without code edits.
+
+dimensions:
+  technical:
+    weight: 0.25
+    signals:
+      trend:        { weight: 0.35, normalize: piecewise_linear, direction: positive }
+      rsi:          { weight: 0.30, normalize: piecewise_linear, direction: positive }
+      macd:         { weight: 0.20, normalize: piecewise_linear, direction: positive }
+      volatility:   { weight: 0.15, normalize: zscore, direction: negative, window: 30 }
+
+  funding:
+    weight: 0.25
+    signals:
+      exchange_netflow:   { weight: 0.50, normalize: zscore, direction: negative, window: 30 }
+      volume_change:      { weight: 0.30, normalize: percentile, direction: positive, window: 90 }
+      large_transfer_bias: { weight: 0.20, normalize: zscore, direction: negative, window: 30 }
+
+  onchain:
+    weight: 0.20
+    signals:
+      active_addresses_change: { weight: 0.40, normalize: percentile, direction: positive, window: 30 }
+      tx_count_change:         { weight: 0.30, normalize: percentile, direction: positive, window: 30 }
+      holder_concentration:    { weight: 0.30, normalize: piecewise_linear, direction: negative }
+
+  sentiment:
+    weight: 0.15
+    signals:
+      fear_greed:    { weight: 0.40, normalize: piecewise_linear, direction: positive }
+      social_volume: { weight: 0.35, normalize: percentile, direction: positive, window: 30 }
+      news_bias:     { weight: 0.25, normalize: piecewise_linear, direction: positive }
+
+  risk:
+    weight: 0.15
+    # Risk signals are penalties: higher raw severity => LOWER score (direction: negative).
+    signals:
+      unlock_pressure:   { weight: 0.35, normalize: piecewise_linear, direction: negative }
+      contract_risk:     { weight: 0.30, normalize: piecewise_linear, direction: negative }
+      regulatory_risk:   { weight: 0.20, normalize: piecewise_linear, direction: negative }
+      liquidity_risk:    { weight: 0.15, normalize: piecewise_linear, direction: negative }
+
+# Liquidity penalty (§7.3): when the liquidity score (0-1) is below threshold,
+# multiply the final total by `factor`.
+liquidity:
+  threshold: 0.3
+  factor: 0.8
+
+# Risk-level bands by total score.
+risk_bands:
+  - { min: 80, level: strong }
+  - { min: 60, level: moderate-strong }
+  - { min: 40, level: neutral }
+  - { min: 20, level: weak }
+  - { min: 0,  level: high-risk }
+
+# When data_completeness falls below this, downgrade conclusions (§7.2).
+min_data_completeness: 0.6

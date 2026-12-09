@@ -1,0 +1,141 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2005/Atom" xmlns:ns1="http://purl.org/rss/1.0/modules/syndication/" xmlns:ns2="http://search.yahoo.com/mrss/" xmlns:ns4="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data</title>
+    <link>https://www.coindesk.com/</link>
+    <ns0:link rel="self" type="application/rss+xml" href="https://www.coindesk.com/arc/outboundfeeds/rss" />
+    <ns0:link rel="hub" href="true" />
+    <description>Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates.</description>
+    <lastBuildDate>Thu, 11 Jun 2026 13:01:47 +0000</lastBuildDate>
+    <language>en-US</language>
+    <copyright>© 2026 CoinDesk, Inc.</copyright>
+    <generator>CoinDesk</generator>
+    <ttl>5</ttl>
+    <ns1:updatePeriod>hourly</ns1:updatePeriod>
+    <ns1:updateFrequency>1</ns1:updateFrequency>
+    <image>
+      <url>https://downloads.coindesk.com/arc/failsafe/feeds/coindesk-feed-logo.png</url>
+      <title>CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data</title>
+      <link>https://www.coindesk.com/</link>
+    </image>
+    <item>
+      <title>Ondo Finance hires former Invesco ETF chief to build onchain investment products</title>
+      <link>https://www.coindesk.com/business/2026/06/10/ondo-finance-hires-former-invesco-etf-chief-to-build-onchain-investment-products</link>
+      <ns2:content url="https://cdn.sanity.io/images/s3y3vcno/production/39a586bd613933cd0e5925364c809629f7576750-711x400.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image" />
+      <guid isPermaLink="false">cc7c89de-3ce9-4d7d-b73c-01bf6730305b</guid>
+      <pubDate>Thu, 11 Jun 2026 12:57:56 +0000</pubDate>
+      <description>John Hoffman will spearhead Ondo's expansion from tokenizing individual assets to full investment portfolios and strategies.</description>
+      <dc:creator>Krisztian Sandor</dc:creator>
+      <ns4:encoded />
+      <dc:description />
+      <category domain="https://www.coindesk.com/business">Finance</category>
+      <category domain="tag">Tokenization</category>
+      <category domain="tag">Exclusive</category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title>It's not SpaceX. Bitcoin ETF outflows may be an arbitrage story</title>
+      <link>https://www.coindesk.com/markets/2026/06/11/bitcoin-etf-outflows-may-be-more-about-arbitrage-unwinds-than-spacex-fomo</link>
+      <ns2:content url="https://cdn.sanity.io/images/s3y3vcno/production/ef5792240e68641d8cb2648225031fd7638aafd0-3000x2001.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image" />
+      <guid isPermaLink="false">5c9f2938-7367-4f81-8169-5bb697700afa</guid>
+      <pubDate>Thu, 11 Jun 2026 12:42:19 +0000</pubDate>
+      <description>While some analysts argue investors are selling bitcoin to free up capital for anticipated IPOs such as SpaceX and Anthropic, Sygnum's Fabian Dori says market data points elsewhere.</description>
+      <dc:creator>Jamie Crawley</dc:creator>
+      <dc:creator>AI Boost</dc:creator>
+      <ns4:encoded />
+      <dc:description />
+      <category domain="https://www.coindesk.com/markets">Markets</category>
+      <category domain="tag">ETFs</category>
+      <category domain="tag">SpaceX</category>
+      <category domain="tag">Bitcoin News</category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title>Michael Saylor and Jack Mallers go toe-to-toe over Strategy's bitcoin reporting metrics</title>
+      <link>https://www.coindesk.com/markets/2026/06/11/michael-saylor-and-jack-mallers-go-toe-to-toe-over-strategy-s-bitcoin-reporting-metrics</link>
+      <ns2:content url="https://cdn.sanity.io/images/s3y3vcno/production/3a6393eb4ae1f1db4ef1caec0023161c16707226-6000x3376.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image" />
+      <guid isPermaLink="false">395cc547-dd7c-416f-a56e-942a8edb0f19</guid>
+      <pubDate>Thu, 11 Jun 2026 11:52:57 +0000</pubDate>
+      <description>The two bitcoin treasury leaders renewed the debate over Strategy's mNAV and dilution, with Saylor arguing that equity issuance for cash strengthens, rather than dilutes, shareholders.</description>
+      <dc:creator>James Van Straten</dc:creator>
+      <ns4:encoded />
+      <dc:description />
+      <category domain="https://www.coindesk.com/markets">Markets</category>
+      <category domain="tag">Bitcoin News</category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title>As SpaceX IPO approaches, Polymarket, Ventuals assign $2 trillion valuation onchain</title>
+      <link>https://www.coindesk.com/daybook-us/2026/06/11/as-spacex-ipo-approaches-polymarket-ventuals-assign-usd2-trillion-valuation-onchain</link>
+      <ns2:content url="https://cdn.sanity.io/images/s3y3vcno/production/11c55b6567d8f4b955a7e07e1d6725ce96ca4c6b-1920x1280.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image" />
+      <guid isPermaLink="false">68ac556c-b195-49f0-a7b7-c2e8e2cc40fd</guid>
+      <pubDate>Thu, 11 Jun 2026 11:23:54 +0000</pubDate>
+      <description>Your day-ahead look for June 11, 2026</description>
+      <dc:creator>Omkar Godbole</dc:creator>
+      <ns4:encoded />
+      <dc:description />
+      <category domain="https://www.coindesk.com/daybook-us">Crypto Daybook Americas</category>
+      <category domain="tag">Crypto Daybook Americas</category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title>Bitcoin advances, holds above key technical level that ether, solana can't break through</title>
+      <link>https://www.coindesk.com/markets/2026/06/11/bitcoin-advances-holds-above-key-technical-level-that-ether-solana-can-t-break-through</link>
+      <ns2:content url="https://cdn.sanity.io/images/s3y3vcno/production/52f0f2e25ac03c42dc6b3ba111b1458e3cf3f9db-1500x1000.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image" />
+      <guid isPermaLink="false">17fa8bba-9428-45a1-8037-3e2250f06698</guid>
+      <pubDate>Thu, 11 Jun 2026 10:45:05 +0000</pubDate>
+      <description>BTC's dominance rate has risen from last week's low, a sign of renewed capital flowing into the largest cryptocurrency as major altcoins struggle.</description>
+      <dc:creator>Omkar Godbole</dc:creator>
+      <dc:creator>Shaurya Malwa</dc:creator>
+      <ns4:encoded />
+      <dc:description />
+      <category domain="https://www.coindesk.com/markets">Markets</category>
+      <category domain="tag">Crypto Markets Today</category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title>Japan’s parliament poised to pass sweeping bill to regulate crypto like stocks</title>
+      <link>https://www.coindesk.com/policy/2026/06/11/japan-passes-sweeping-bill-regulating-crypto-like-stocks-with-lower-taxes-to-drive-growth</link>
+      <ns2:content url="https://cdn.sanity.io/images/s3y3vcno/production/da3fc1d20018e17c776512d8e7eaf16ae29a2ef9-2592x1944.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image" />
+      <guid isPermaLink="false">0f020752-5d7e-44f7-a882-baa668b10a3d</guid>
+      <pubDate>Thu, 11 Jun 2026 10:32:19 +0000</pubDate>
+      <description>The new rules, which are expected to come into effect in 2027, aim to foster innovation and crypto market growth to meet internal and external demand for digital asset services.</description>
+      <dc:creator>Olivier Acuna</dc:creator>
+      <ns4:encoded />
+      <dc:description />
+      <category domain="https://www.coindesk.com/policy">Policy</category>
+      <category domain="tag">Japan</category>
+      <category domain="tag">Cryptocurrency</category>
+      <category domain="tag">Regulation</category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title>BlackRock's income-paying bitcoin ETF nears launch at a fee that undercuts rivals</title>
+      <link>https://www.coindesk.com/markets/2026/06/11/blackrock-s-income-paying-bitcoin-etf-nears-launch-at-a-fee-that-undercuts-rivals</link>
+      <ns2:content url="https://cdn.sanity.io/images/s3y3vcno/production/5eda3f2941b1af76c37db38c8f034e356c2c36d0-5196x3464.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image" />
+      <guid isPermaLink="false">571fbc23-4b43-42cc-aec7-f6367f80cdf0</guid>
+      <pubDate>Thu, 11 Jun 2026 08:59:29 +0000</pubDate>
+      <description>The iShares Bitcoin Premium Income ETF makes money by selling call options on BlackRock's own IBIT. </description>
+      <dc:creator>Shaurya Malwa</dc:creator>
+      <ns4:encoded />
+      <dc:description />
+      <category domain="https://www.coindesk.com/markets">Markets</category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title>Philippines' central bank says Binance and its local partner lack licenses to operate</title>
+      <link>https://www.coindesk.com/policy/2026/06/11/philippines-central-bank-says-binance-and-its-local-partner-lack-licenses-to-operate</link>
+      <ns2:content url="https://cdn.sanity.io/images/s3y3vcno/production/b0c4e35cc37acbbd2deffb1aa8985ccde816eaf9-6000x4000.jpg?fm=jpg&amp;w=1920&amp;h=1080&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image" />
+      <guid isPermaLink="false">ec696a46-a482-4316-a76b-9c340303abeb</guid>
+      <pubDate>Thu, 11 Jun 2026 08:49:47 +0000</pubDate>
+      <description>Binance and its local partner do not hold the necessary license required to operate in the country, the Philippine central bank said, according to a local media report.</description>
+      <dc:creator>Omkar Godbole</dc:creator>
+      <ns4:encoded />
+      <dc:description />
+      <category domain="https://www.coindesk.com/policy">Policy</category>
+      <category domain="tag">Binance</category>
+      <category domain="tag">Regulation</category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    </channel>
+</rss>
